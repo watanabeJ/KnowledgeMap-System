@@ -1,0 +1,31 @@
+{
+  "name": "knowledgemap-client",
+  "version": "1.0.0",
+  "description": "KnowledgeMap frontend - Mind mapping note system",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["mindmap", "react", "reactflow", "tailwindcss"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.15.0",
+    "reactflow": "^11.8.3",
+    "axios": "^1.5.0",
+    "lucide-react": "^0.279.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.4",
+    "autoprefixer": "^10.4.15",
+    "postcss": "^8.4.29",
+    "tailwindcss": "^3.3.3",
+    "vite": "^4.4.9"
+  }
+}
